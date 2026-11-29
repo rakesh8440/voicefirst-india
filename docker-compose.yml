@@ -1,0 +1,9 @@
+services:
+  voicefirst-india:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voicefirst-india
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
